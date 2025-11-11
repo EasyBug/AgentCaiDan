@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+*.log
+.DS_Store
+test_api.py
+TEST_GUIDE.md
+README.md
+
